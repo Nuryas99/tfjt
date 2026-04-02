@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Метод test()</title>
+</head>
+<body>
+
+<h2>Результаты проверок</h2>
+<pre id="output"></pre>
+
+<script>
+let results = [];
+
+// №1 — время hh:mm:ss
+let time = '12:30:45';
+results.push(/^([01]\d|2[0-3]):[0-5]\d:[0-5]\d$/.test(time));
+
+// №2 — http:// или https://
+let url = 'https://site.com';
+results.push(/^https?:\/\//.test(url));
+
+// №3 — txt, html, php
+let file1 = 'index.html';
+results.push(/\.(txt|html|php)$/.test(file1));
+
+// №4 — jpg или jpeg
+let file2 = 'photo.jpeg';
+results.push(/\.(jpg|jpeg)$/.test(file2));
+
+// №5 — jpg, jpeg, png
+let file3 = 'image.png';
+results.push(/\.(jpg|jpeg|png)$/.test(file3));
+
+// №6 — число от 1 до 12 цифр
+let num = '123456789';
+results.push(/^\d{1,12}$/.test(num));
+
+// №7 — дата yyyy-mm-dd
+let date1 = '2025-12-31';
+results.push(/^\d{4}-\d{2}-\d{2}$/.test(date1));
+
+// №8 — дата dd.mm.yyyy
+let date2 = '31.12.2025';
+results.push(/^\d{2}\.\d{2}\.\d{4}$/.test(date2));
+
+// №9 — email
+let email = 'test@mail.com';
+results.push(/^[\w.-]+@\w+\.\w+$/.test(email));
+
+// №10 — домен
+let domain = 'google.com';
+results.push(/^[a-z0-9-]+\.[a-z]{2,}$/i.test(domain));
+
+// №11 — начинается с http://
+let http = 'http://example.com';
+results.push(/^http:\/\//.test(http));
+
+document.getElementById('output').textContent = results.join('\n');
+</script>
+
+</body>
+</html>

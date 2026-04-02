@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Регулярка в переменной</title>
+</head>
+<body>
+
+<h2>Результат</h2>
+<p id="task"></p>
+
+<script>
+let str = 'a aa aaa aaaa aaaa';
+
+// выносим регулярку в переменную
+let reg = /a+/;
+
+let res = str.replace(reg, '!');
+document.getElementById('task').textContent = res;
+</script>
+
+</body>
+</html>

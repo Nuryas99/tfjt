@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Метод search()</title>
+</head>
+<body>
+
+<h2>Позиция числа из 3 цифр</h2>
+<p id="result"></p>
+
+<script>
+let str = '1 23 456 789';
+
+// ищем первое число из 3 цифр
+let res = str.search(/\b\d{3}\b/);
+
+document.getElementById('result').textContent = res;
+</script>
+
+</body>
+</html>

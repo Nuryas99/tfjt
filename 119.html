@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Разбивка даты и времени</title>
+</head>
+<body>
+
+<h2>Разбивка строки даты и времени</h2>
+<pre id="result"></pre>
+
+<script>
+let str = '2025-12-31 12:59:59';
+
+// разбиваем по дефису, двоеточию или пробелу
+let arr = str.split(/[- :]/);
+
+document.getElementById('result').textContent = JSON.stringify(arr);
+</script>
+
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Поиск цифр</title>
+</head>
+<body>
+
+<h2>Задача 1 — найти подстроку с цифрами</h2>
+<p id="task1"></p>
+
+<h2>Задача 2 — найти позицию первой цифры</h2>
+<p id="task2"></p>
+
+<script>
+let str = 'aaa 123 bbb';
+
+// №1 — найти подстроку с цифрами
+let match = str.match(/\d+/);
+document.getElementById('task1').textContent = match ? match[0] : 'Не найдено';
+
+// №2 — позиция первой цифры
+let pos = str.search(/\d/);
+document.getElementById('task2').textContent = pos;
+</script>
+
+</body>
+</html>
